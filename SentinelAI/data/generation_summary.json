@@ -1,0 +1,20 @@
+{
+    "project": "SentinelAI",
+    "task": "Task 01 - Synthetic Dataset Generation",
+    "users": 500,
+    "events": 50000,
+    "normal_events": 46500,
+    "anomalous_events": 3500,
+    "anomaly_ratio": 0.07,
+    "anomaly_distribution": {
+        "normal": 46500,
+        "brute_force": 700,
+        "unusual_hour": 560,
+        "combined": 560,
+        "new_device": 560,
+        "ip_switching": 560,
+        "geo_anomaly": 560
+    },
+    "missing_values": 0,
+    "duplicate_event_ids": 0
+}

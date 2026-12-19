@@ -1,0 +1,9 @@
+Reason,Count
+Login from an unfamiliar IP address,216
+Multi-factor authentication not used,197
+Login from an unfamiliar country,150
+Authentication attempt failed,144
+Login from an unfamiliar device,133
+Unusually short session duration,78
+Login outside user's typical time pattern,64
+No specific behavioural indicator identified,2
